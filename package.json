@@ -1,0 +1,16 @@
+{
+  "name": "beyond_the_blue",
+  "version": "1.0.0",
+  "description": "Beyond the Blue · 向着更远的地方",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:pages": "node build.mjs --pages",
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  },
+  "private": true
+}
