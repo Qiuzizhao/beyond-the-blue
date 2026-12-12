@@ -4,7 +4,8 @@ import {join} from 'node:path'
 
 const pages=process.argv.includes('--pages')
 const out=pages?'dist':'.'
-const withScore=!pages&&existsSync('soundtrack.m4a')
+const withScore=existsSync('soundtrack.m4a')
+if(pages&&!withScore)throw new Error('GitHub Pages 发布需要 soundtrack.m4a，请先恢复电影配乐。')
 const bundle=await build({
   entryPoints:['main.js'],bundle:true,format:'iife',minify:true,write:false,
   loader:{'.webp':'dataurl','.bin':'binary','.mp3':'binary'},

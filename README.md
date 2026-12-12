@@ -4,7 +4,7 @@
 
 [开始旅程](https://qiuzizhao.github.io/beyond-the-blue/) · [从夕阳出发](https://qiuzizhao.github.io/beyond-the-blue/Beyond-the-Blue-Sunset.html)
 
-使用 Three.js 和 WebGL 2 实时渲染。默认进入电影运镜，循环播放约 78 秒的旅程。若浏览器限制自动播放，轻点画面即可启用环境音。
+使用 Three.js 和 WebGL 2 实时渲染。默认进入电影运镜，循环播放约 78 秒的旅程，配乐为ヨルシカ的《老人と海》。若浏览器限制自动播放，轻点画面或按 M 即可播放配乐。其他视角可听到列车、海浪和鸟鸣。
 
 | 操作 | 功能 |
 | --- | --- |
