@@ -1,16 +1,7 @@
+# Local dependencies, temporary diagnostics and duplicate build output
 node_modules/
-.DS_Store
 .qa/
-
-# Standalone builds and local review material
-/index.html
-/Beyond-the-Blue-Sunset.html
 /dist/
-/visual-audit.html
-/*.jpg
-/*.mp4
-/sound-preview.mp3
-/sky.webp
-/soundtrack.m4a
+.DS_Store
 .env
 .env.*

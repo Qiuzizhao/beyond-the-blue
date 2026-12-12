@@ -17,3 +17,27 @@
 | H、F | 隐藏界面、切换全屏 |
 
 可下载单个 HTML 文件离线打开。建议使用支持 WebGL 2 且已开启硬件加速的浏览器。
+
+## 本地开发
+
+仓库包含完整源码、素材和可直接打开的两个单文件网页。使用 Node.js 22 或更新版本，在仓库根目录运行以下命令。
+
+```sh
+npm ci
+npm test
+npm run build
+```
+
+构建会更新根目录的 `index.html` 和 `Beyond-the-Blue-Sunset.html`。GitHub Pages 从 `main` 分支根目录发布。修改源码后请重新构建，并将生成的两个网页一起提交。若只想在本地检查构建结果，可用 `npm run build:pages` 输出到 `dist/`。
+
+| 文件 | 用途 |
+| --- | --- |
+| `shell.html`、`main.js`、`build.mjs` | 页面模板、场景整合和打包 |
+| `cinema.js`、`cadence.js`、`optics.js` | 电影镜头、帧间隔和后期处理 |
+| `sea.js`、`mirror.js`、`*.webp`、`wave_field.bin` | 海面、反射、天空贴图和波浪数据 |
+| `train.js`、`railway.js`、`harbor.js`、`station-clock.js` | 程序化模型和场景细节 |
+| `music.js`、`soundtrack.m4a`、`sound.js`、`sounds/` | 电影配乐、环境音和混音 |
+| `test/` | 帧率、音效和可见性测试 |
+| `*.jpg`、`*-check.mp4`、`sound-preview.mp3`、`visual-audit.html` | 开发期间的画面、音效和历史复检记录 |
+
+仓库已包含生成好的波浪数据和音效。仅在重新生成这些素材时需要 Python 和 NumPy，生成音效另需 FFmpeg。相关脚本为 `wave_field.py` 和 `sounds/generate.py`。
